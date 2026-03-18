@@ -1,0 +1,9 @@
+# College Login Configuration Example
+# Copy this file to config.txt and run setup.bat to configure your credentials
+#
+# Format (must be encrypted via setup.bat):
+# username=your_username
+# password=your_password
+# mode=gui  (or 'cli' for command-line mode)
+
+# NOTE: This is just an example. Run setup.bat to create a working config.txt
